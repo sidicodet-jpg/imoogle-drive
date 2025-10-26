@@ -1,0 +1,52 @@
+# Backend and server files
+tdrive/backend/
+tdrive/connectors/
+tdrive/docker/
+
+# Documentation
+Documentation/
+Contribute/
+*.md
+!README.md
+!VERCEL_DEPLOYMENT.md
+
+# Docker files
+docker-compose*.yml
+Dockerfile*
+docker-bake.hcl
+
+# Development files
+.git/
+.github/
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment files
+.env*
+!.env.example
+
+# Build artifacts
+dist/
+build/
+coverage/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+*.swp
+*.swo
+*~
+
+# Temporary files
+tmp/
+temp/
