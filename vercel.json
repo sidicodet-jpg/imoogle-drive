@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "tdrive/frontend/package.json",
+      "use": "@vercel/static-build",
+      "config": {
+        "distDir": "build"
+      }
+    }
+  ],
+  "routes": [
+    {
+      "src": "/static/(.*)",
+      "dest": "/static/$1"
+    },
+    {
+      "src": "/storybook/(.*)",
+      "dest": "/storybook/$1"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/index.html"
+    }
+  ],
+  "buildCommand": "cd tdrive/frontend && npm install && npm run build",
+  "outputDirectory": "tdrive/frontend/build",
+  "installCommand": "cd tdrive/frontend && npm install",
+  "framework": null
+}

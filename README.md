@@ -1,6 +1,6 @@
-# Twake Drive
+# Imoogle Drive
 <p align="center">
-  <a href="https://github.com/linagora/twake-drive">
+  <a href="https://github.com/sidicodet-jpg/imoogle-drive">
    <img src="https://github.com/linagora/twake-drive/assets/146178981/01827068-13b8-420a-9159-bf3d97220a12" alt="Logo">
   </a>
 
@@ -11,16 +11,16 @@
   <p align="center">
     <b align="center">The open-source alternative to Google Drive.</b>
     <br />
-    <a href="https://twake.app"><strong>Learn more »</strong></a>
+    <a href="https://imoogle-drive.com"><strong>Learn more »</strong></a>
     <br />
     <br />
     <a href="https://t.me/+HIWCtSkvTpxiNjcy">Telegram</a>
     |
-    <a href="https://twake-drive.com">Website</a>
+    <a href="https://imoogle-drive.com">Website</a>
     |
-    <a href="https://github.com/linagora/twake-drive/issues">Issues</a>
+    <a href="https://github.com/sidicodet-jpg/imoogle-drive/issues">Issues</a>
     |
-    <a href="https://github.com/linagora/twake-drive/milestones">Roadmap</a>
+    <a href="https://github.com/sidicodet-jpg/imoogle-drive/milestones">Roadmap</a>
   </p>
 </p>
 
@@ -34,7 +34,7 @@ To get a local copy up and running, please follow these simple steps.
 
 1. Clone the repo
    ```sh
-   git clone https://github.com/linagora/twake-drive
+   git clone https://github.com/sidicodet-jpg/imoogle-drive
    ```
 2. Run it with Docker
    ```sh
@@ -79,4 +79,4 @@ To get a local copy up and running, please follow these simple steps.
 
 ## License
 
-Twake Drive is licensed under [Affero GPL v3](https://github.com/linagora/twake-drive/blob/main/LICENSE)
+Imoogle Drive is licensed under [Affero GPL v3](https://github.com/sidicodet-jpg/imoogle-drive/blob/main/LICENSE)

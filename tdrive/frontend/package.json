@@ -1,7 +1,7 @@
 {
-  "name": "tdrive",
+  "name": "imoogle-drive",
   "version": "2020.3.107",
-  "repository": "https://github.com/Tdrive/Tdrive",
+  "repository": "https://github.com/sidicodet-jpg/imoogle-drive",
   "license": "AGPL-3.0",
   "scripts": {
     "dev:frontend": "craco start",
